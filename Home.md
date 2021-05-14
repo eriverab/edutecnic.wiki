@@ -4,9 +4,7 @@ El contingut d'aquest espai es lliure, a disposició dels professors i ha de ser
 
 ## App inventor
 
-### Propera edició
-
-[https://edutecnic.org/ca/programacio/curs/20160/juliol-2021-iniciacio-a-la-programacio-amb-app-inventor](https://edutecnic.org/ca/programacio/curs/20160/juliol-2021-iniciacio-a-la-programacio-amb-app-inventor)
+Curs d'introducció a app Inventor, entorn de programació de APPS pensant per ensenyar a programar als cicles inicials
 
 ### Informació relacionada:
 

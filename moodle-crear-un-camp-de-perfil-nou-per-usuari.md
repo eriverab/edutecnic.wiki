@@ -51,3 +51,7 @@ I si anem a veure la fitxa d'usuari podem veure també a l'apartat altres camps,
 i a la fitxa d'edició del perfil
 
 ![](https://user-images.githubusercontent.com/70383718/132123125-7396fcc2-f24c-4bec-9c85-4ed583d60d3e.png)
+
+### Documentació a moodle.org
+
+[Documentació a moodle.org](https://docs.moodle.org/all/es/Campos_de_perfil_de_usuario)

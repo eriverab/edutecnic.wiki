@@ -1,5 +1,7 @@
 # Teams - Sincronitzar amb l'equip local
 
+[Tornar a l'index de teams](https://github.com/eriverab/edutecnic/wiki/Teams)
+
 El equips de teams, es poden sincronitzar amb l'equip local, de forma que poguem treballar un document, directament amb l'aplicacio d'escriptori local o bé a través de teams.
 
 Per fer això, només cal anar a l'equip que volem sincronitzar  i prèmer el botó sincronizar

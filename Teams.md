@@ -1,6 +1,14 @@
 ## Teams
 
-## Resolució de problemes
+Recopilacio d'opcions de teams pel treball col·laboratiu.
+
+## 1.- Sincronitzar amb l'equip local
+
+Podem sincronitzar els fitxers de teams amb els equips locals, de forma que sigui, en certs cassos, més fàcil treballar amb ells.
+
+[Veure en la pàgina de sincronització, com sincronitzar  amb l'equip local](https://github.com/eriverab/edutecnic/wiki/teams---sincronizar-amb-l'equip-local)
+
+## 2.- Resolució de problemes
 
 Mòdul de resolució de problemes
 

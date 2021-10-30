@@ -6,13 +6,13 @@ Recopilació d'exercicis i links amb informació sobre powerShell
 
 Per  juntar fitxers de text (per exemple, 100 fitxers de text, cada un  amb una sentència sql)  en un sol fitxer que les tingui totes, es pot executar una sentència PowerShell que ho faci.
 
-Cal obrir una finestra powerShell de windows i en una carpeta on tinguem tots els fitxers a juntar, executem la següent sentència: 
+Cal obrir una finestra powerShell de windows i en una carpeta on tinguem tots els fitxers a juntar, executem la següent sentència:
 
 ```
 for %f in (*.sql) do type "%f" >> tots.sql 
 ```
 
-**Pasos a seguir per l'exemple**: 
+**Pasos a seguir per l'exemple**:
 
 1.- Tenemos 100 fitxers amb sentències sql que volem executar de cop:
 
@@ -35,3 +35,11 @@ Mirar el següent blog i seguir les instruccions
 **font:**
 
 [https://blog.victorsilva.com.uy/excel-desde-powershell/](https://blog.victorsilva.com.uy/excel-desde-powershell/)
+
+## Exercici 3: Modificar tot un conjunt de fitxers de forma automàtica
+
+Mirar el següent post i fer un canvi a un conjunt de fitxers situats a una carpeta
+
+Font:
+
+[https://www.it-swarm-es.com/es/powershell/recorrer-los-archivos-en-un-directorio-usando-powershell/1042044101/](https://www.it-swarm-es.com/es/powershell/recorrer-los-archivos-en-un-directorio-usando-powershell/1042044101/)

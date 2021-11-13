@@ -43,3 +43,7 @@ Mirar el següent post i fer un canvi a un conjunt de fitxers situats a una carp
 Font:
 
 [https://www.it-swarm-es.com/es/powershell/recorrer-los-archivos-en-un-directorio-usando-powershell/1042044101/](https://www.it-swarm-es.com/es/powershell/recorrer-los-archivos-en-un-directorio-usando-powershell/1042044101/)
+
+## Exercici 4: Mirar la documentació de microsoft sobre powershell
+
+[https://docs.microsoft.com/es-es/powershell/scripting/how-to-use-docs?view=powershell-7.2](https://docs.microsoft.com/es-es/powershell/scripting/how-to-use-docs?view=powershell-7.2)

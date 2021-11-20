@@ -50,6 +50,8 @@ Font:
 
 ## Exercici 5: fer un recorregut per cada carpeta d'un director i mirar l'espai que ocupa
 
+Per això fem servir foreach i $file
+
 ```
 foreach ($file in Get-ChildItem)
 {

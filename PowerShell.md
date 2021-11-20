@@ -47,3 +47,14 @@ Font:
 ## Exercici 4: Mirar la documentació de microsoft sobre powershell
 
 [https://docs.microsoft.com/es-es/powershell/scripting/how-to-use-docs?view=powershell-7.2](https://docs.microsoft.com/es-es/powershell/scripting/how-to-use-docs?view=powershell-7.2)
+
+## Exercici 5: fer un recorregut per cada carpeta d'un director i mirar l'espai que ocupa
+
+```
+foreach ($file in Get-ChildItem)
+{
+    Write-Host $file
+    Write-Host $file.length
+    Write-Host $file.lastaccesstime
+}
+```

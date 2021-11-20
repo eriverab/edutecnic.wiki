@@ -44,7 +44,7 @@ Font:
 
 [https://www.it-swarm-es.com/es/powershell/recorrer-los-archivos-en-un-directorio-usando-powershell/1042044101/](https://www.it-swarm-es.com/es/powershell/recorrer-los-archivos-en-un-directorio-usando-powershell/1042044101/)
 
-## Exercici 4: Mirar la documentació de microsoft sobre powershell
+## Exercici 4: Mirar la documentació de microsoft s`o`bre powershell
 
 [https://docs.microsoft.com/es-es/powershell/scripting/how-to-use-docs?view=powershell-7.2](https://docs.microsoft.com/es-es/powershell/scripting/how-to-use-docs?view=powershell-7.2)
 
@@ -60,3 +60,58 @@ foreach ($file in Get-ChildItem)
     Write-Host $file.lastaccesstime
 }
 ```
+
+## resolució
+
+la resolució de l'exercici per passos es: 
+
+### 1.- fem la prova directa. obrim finestra de power shell i executem aquest codi
+
+obtenim...
+
+![](https://user-images.githubusercontent.com/70383718/142717168-367a1820-675a-4d0c-b89c-ad4fab9f33dd.png)
+
+Veiem que el recorregut el fà i que efectivament ens dona el nom del fitxer/carpeta i l'espai que ocupa.
+
+### 2.- redirigim la sortida a un fitxer i concatenem les dades per tenir una línea per fitxer/carpeta
+
+Nota per concatenar, posem tot entre cometes dobles
+
+per expressar un literal, el posem entre cometes simples
+
+```
+ foreach ($file in Get-ChildItem) { Write-Host "$file file size: " ($file.length / 1024).ToString("F0") " KB"}
+```
+
+o bien a fichero
+
+```
+ foreach ($file in Get-ChildItem) { 
+ 	$ocupa=($file.length / 1024).ToString("F0")
+ 	"$file file size: $ocupa KB" >> C:\Users\erivera\Documents\espai_c.txt
+ }
+```
+
+## exercici 6: mirar quants fitxers de més de 100k hi ha en un directori
+
+Aquest  exercici ens diu quants fitxers hi ha de més de 100k en un directori
+
+```
+$i = 0
+foreach ($file in Get-ChildItem) {
+  if ($file.length -gt 100KB) {
+    Write-Host $file "file size:" ($file.length / 1024).ToString("F0") KB
+    $i = $i + 1
+  }
+}
+
+if ($i -ne 0) {
+  Write-Host
+  Write-Host $i " file(s) over 100 KB in the current directory."
+}
+else {
+  Write-Host "No files greater than 100 KB in the current directory."
+}
+```
+
+**font:** https://docs.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_foreach?view=powershell-7.2
